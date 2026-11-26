@@ -1,0 +1,16 @@
+CustomerID,TenureMonths,SubscriptionType,MonthlyCharges,ContractType,SupportTickets,Churn,RiskScore,RiskSegment,RiskReasons
+CUST-1003,6,Basic,49.99,Month-to-Month,5,Yes,90,High,Month-to-Month contract (+30); Tenure <= 6 months (+25); Support tickets >= 4 (+25); Basic subscription (+10)
+CUST-1007,3,Basic,49.99,Month-to-Month,6,Yes,90,High,Month-to-Month contract (+30); Tenure <= 6 months (+25); Support tickets >= 4 (+25); Basic subscription (+10)
+CUST-1010,4,Basic,49.99,Month-to-Month,4,Yes,90,High,Month-to-Month contract (+30); Tenure <= 6 months (+25); Support tickets >= 4 (+25); Basic subscription (+10)
+CUST-1014,2,Basic,49.99,Month-to-Month,5,Yes,90,High,Month-to-Month contract (+30); Tenure <= 6 months (+25); Support tickets >= 4 (+25); Basic subscription (+10)
+CUST-1005,8,Pro,79.99,Month-to-Month,4,Yes,55,Medium,Month-to-Month contract (+30); Support tickets >= 4 (+25)
+CUST-1001,12,Basic,49.99,Month-to-Month,3,Yes,40,Medium,Month-to-Month contract (+30); Basic subscription (+10)
+CUST-1012,14,Pro,79.99,Month-to-Month,3,Yes,30,Medium,Month-to-Month contract (+30)
+CUST-1004,36,Enterprise,149.99,Two Year,0,No,10,Low,Monthly charges >= ₹100 (+10)
+CUST-1006,18,Basic,49.99,One Year,2,No,10,Low,Basic subscription (+10)
+CUST-1008,48,Enterprise,149.99,Two Year,1,No,10,Low,Monthly charges >= ₹100 (+10)
+CUST-1011,30,Enterprise,149.99,Two Year,0,No,10,Low,Monthly charges >= ₹100 (+10)
+CUST-1013,22,Basic,49.99,One Year,1,No,10,Low,Basic subscription (+10)
+CUST-1015,40,Enterprise,149.99,Two Year,1,No,10,Low,Monthly charges >= ₹100 (+10)
+CUST-1002,24,Pro,79.99,One Year,1,No,0,Low,No risk flags triggered
+CUST-1009,15,Pro,79.99,One Year,2,No,0,Low,No risk flags triggered
